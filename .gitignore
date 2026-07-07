@@ -1,0 +1,28 @@
+# Virtual environment
+envs/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite
+db.sqlite3
+
+# Static files generated
+staticfiles/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
