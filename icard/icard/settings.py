@@ -27,7 +27,7 @@ SECRET_KEY = os.environ.get(
     'django-insecure-x+5s40ze4h^g7f%a&y$2ahtx++(t+(@-yl^+3ua&3)d58&5o4-'
 )
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = os.environ.get("DEBUG", "False") == "True"
 
 #ALLOWED_HOSTS = ['127.0.0.1', "localhost"]
 ALLOWED_HOSTS = [
